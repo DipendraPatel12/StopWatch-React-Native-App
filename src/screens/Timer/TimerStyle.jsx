@@ -1,0 +1,75 @@
+import { StyleSheet } from 'react-native';
+
+export default styles = StyleSheet.create({
+  container: { flex: 1, backgroundColor: 'black' },
+  innerContainer: { flex: 1, alignItems: 'center', gap: 60, padding: 30 },
+  timerContainer: {
+    justifyContent: 'center',
+    alignItems: 'center',
+    height: 316,
+  },
+  freqTimeHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    width: 350,
+    padding: 20,
+  },
+  card: {
+    width: 320,
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    padding: 15,
+    backgroundColor: '#37474F',
+    marginBottom: 15,
+    borderRadius: 10,
+    elevation: 50,
+  },
+  btn: {
+    backgroundColor: 'red',
+    borderRadius: 50,
+    marginBottom: 20,
+    height: 65,
+    width: 65,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+  modalContainer: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    backgroundColor: 'black',
+  },
+  innerBox: {
+    justifyContent: 'center',
+    alignItems: 'center',
+    gap: 22,
+    padding: 30,
+    borderRadius: 20,
+    backgroundColor: 'black',
+  },
+  input: { backgroundColor: 'grey', width: 300, borderRadius: 10, padding: 20 },
+  modelBtnContainer: {
+    flexDirection: 'row',
+    justifyContent: 'space-evenly',
+    width: 200,
+  },
+  modalBtn: { backgroundColor: 'grey', padding: 15, borderRadius: 10 },
+  title: { fontSize: 24, color: '#fff', marginBottom: 20 },
+
+  row: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginTop: 20,
+    shadowColor: 'grey',
+    shadowOpacity: 20,
+    shadowOpacity: 20,
+  },
+  colon: { fontSize: 28, color: '#fff', marginHorizontal: 5 },
+  item: { justifyContent: 'center', alignItems: 'center' },
+  selectedItem: { backgroundColor: 'rgba(255,255,255,0.2)', borderRadius: 5 },
+  itemText: { fontSize: 35, color: 'white' },
+
+  result: { fontSize: 20, color: '#0f0', marginTop: 30 },
+});
